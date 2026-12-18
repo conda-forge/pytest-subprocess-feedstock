@@ -31,7 +31,9 @@ tests:
       imports:
         - pytest_subprocess
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: A plugin to fake subprocess for pytest
